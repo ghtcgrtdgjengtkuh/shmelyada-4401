@@ -1,0 +1,10 @@
+bot.py
+bot.env
+cipher.py
+*.log
+__pycache__/
+video/make_video.py
+video/*.wav
+video/*.png
+*.wav
+*.png
